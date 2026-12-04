@@ -39,7 +39,7 @@ const Contact = () => {
         <h3>Send us a message <img src={msg_icon} alt="" /></h3>
         <p>Feel free to reach out through contact form or find our contact information below. Your feedback, questions, and suggestions are important to us as we strive to provide exceptional service to our university community.</p>
         <ul>
-            <li><img src={mail_icon} alt="" /><a href='mailto:business@yeshwanth.net'>business@yeshwanth.net</a></li>
+            <li><img src={mail_icon} alt="" /><a href='mailto:yeshwanth@yeshwanth.net'>yeshwanth@yeshwanth.net</a></li>
             <li><img src={phone_icon} alt="" /><a href="tel:+917063929660">+91 70639-29660</a></li>
             <li><img src={location_icon} alt="" />India</li>
         </ul>
