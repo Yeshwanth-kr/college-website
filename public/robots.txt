@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://college-website.yeshwanth.net/sitemap.xml
