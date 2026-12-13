@@ -1,0 +1,17 @@
+# College Website — Responsive University & Academic Portal
+
+> Responsive single-page college and university web application built with React and Vite, featuring academic programs, campus facilities, an interactive video modal, student testimonials, and an admissions contact section.
+
+## Resources
+
+- [Live Application](https://college-website.yeshwanth.net/): Production deployment of the university and campus portal.
+- [Source Code Repository](https://github.com/Yeshwanth-kr/college-website): Open-source React and Vite implementation.
+- [Author Portfolio](https://yeshwanth.net/): Full-stack projects and web utilities by V Yeshwanth Krishna.
+- [Sitemap](https://college-website.yeshwanth.net/sitemap.xml): XML sitemap for search and agent discovery.
+
+## Sections & Capabilities
+
+- **Academic Programs:** Interactive cards showcasing undergraduate and postgraduate degree offerings.
+- **About & Campus Video:** Institutional overview paired with a modal HTML5 video player.
+- **Campus Gallery & Testimonials:** Photo gallery of university infrastructure alongside an interactive student review carousel.
+- **Admissions Contact:** Campus contact information and student inquiry submission form.
